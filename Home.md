@@ -5,3 +5,4 @@ O projeto ... visa otimizar a qualidade, velocidade e eficiência do serviço em
 
 1. [Tema e descrição do projeto](1.-Tema-e-descrição-do-projeto)
 2. [Colaboradores](2.-Colaboradores)
+3. [Colaboradores](3.-Diagrama de atividades)
