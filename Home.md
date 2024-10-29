@@ -5,5 +5,5 @@ Este projeto visa otimizar a qualidade, velocidade e eficiência do serviço em 
 
 1. [Tema e descrição do projeto](1.-Tema-e-descrição-do-projeto)
 2. [Diagrama de Atividades](2.-Diagrama-de-atividades)
-3. [Vídeos explicativos[(3.-Vídeos-explicativos)
+3. [Vídeos explicativos](3.-Vídeos-explicativos)
 4. [Colaboradores](4.-Colaboradores)
